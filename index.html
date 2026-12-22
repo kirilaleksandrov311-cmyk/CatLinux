@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CAT LINUX — a community Linux Mint-based desktop project with a bold orange and black identity.">
+  <meta name="theme-color" content="#101010">
+  <title>CAT LINUX — A Linux Mint-based desktop</title>
+  <link rel="icon" href="assets/cat.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="CAT LINUX home">
+      <img src="assets/cat.svg" alt="" class="brand-mark">
+      <span><b>CAT</b> LINUX</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#try">Try it</a><a href="#features">Features</a>
+      <a href="#screenshots">Preview</a><a href="#download">Download</a><a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> COMMUNITY LINUX PROJECT</p>
+        <h1><span>CAT</span> LINUX</h1>
+        <h2>A Linux Mint-based operating system.</h2>
+        <p class="tagline">Fast-looking. Friendly. Yours.</p>
+        <p class="intro">A familiar Cinnamon desktop with a bold orange-and-black identity. CAT LINUX is a work in progress, built one release at a time.</p>
+        <div class="actions">
+          <a class="button primary" href="#try">Explore the preview <span>↗</span></a>
+          <a class="button secondary" href="#download">Download status</a>
+        </div>
+        <p class="fineprint">Independent community project · Not affiliated with or endorsed by Linux Mint.</p>
+      </div>
+      <div class="hero-art" aria-label="CAT LINUX orange and black cat artwork">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="glow"></div>
+        <img src="assets/cat.svg" alt="Minimal CAT LINUX cat emblem" class="hero-cat">
+        <span class="art-label">CURIOUS BY DESIGN</span>
+      </div>
+    </section>
+
+    <section class="spec-strip" aria-label="Project details">
+      <div><strong>BASE</strong><span>Linux Mint 22.x</span></div>
+      <div><strong>DESKTOP</strong><span>Cinnamon planned</span></div>
+      <div><strong>STYLE</strong><span>Orange / black</span></div>
+      <div><strong>STATUS</strong><span class="status">In development</span></div>
+    </section>
+
+    <section class="section try-section" id="try">
+      <div class="section-heading">
+        <p class="eyebrow">BROWSER PREVIEW</p>
+        <h2>Take a little <span>CAT LINUX</span> for a spin.</h2>
+        <p>This interactive mock desktop lets you explore the proposed look. It is not a running Linux computer.</p>
+      </div>
+      <div class="demo-frame">
+        <div class="demo-top"><span class="window-dots"><i></i><i></i><i></i></span><span>CAT LINUX — Desktop preview</span><button id="resetDemo" class="tiny-button">Reset preview</button></div>
+        <div class="desktop" id="desktop">
+          <div class="desktop-icons">
+            <button class="desktop-icon" data-app="Computer"><span>▣</span>Computer</button>
+            <button class="desktop-icon" data-app="Home"><span>▰</span>Home</button>
+            <button class="desktop-icon" data-app="Trash"><span>♲</span>Trash</button>
+          </div>
+          <div class="desktop-center">
+            <img src="assets/cat.svg" alt="" class="desktop-cat">
+            <h3>Welcome to CAT LINUX</h3>
+            <p>A preview of what's possible.</p>
+            <button class="button primary small" id="welcomeButton">Explore desktop</button>
+          </div>
+          <div class="app-window" id="appWindow" hidden>
+            <div class="app-title"><span id="appTitle">Welcome</span><button id="closeApp" aria-label="Close window">×</button></div>
+            <div class="app-content" id="appContent">Welcome to the CAT LINUX desktop preview.</div>
+          </div>
+          <div class="panel">
+            <button class="menu-button" id="startMenu"><img src="assets/cat.svg" alt=""> Menu</button>
+            <span class="panel-app">●</span><span class="panel-app">▣</span>
+            <span class="panel-spacer"></span><span class="tray">◖ Wi-Fi　🔊　<span id="clock">12:00</span></span>
+          </div>
+          <div class="start-popup" id="startPopup" hidden>
+            <strong>CAT LINUX</strong>
+            <button data-app="Welcome">Welcome</button><button data-app="Files">Files</button><button data-app="About CAT LINUX">About CAT LINUX</button>
+          </div>
+        </div>
+        <p class="demo-caption">Interactive visual mockup · Not a live virtual machine</p>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading">
+        <p class="eyebrow">PROJECT GOALS</p><h2>Made to feel <span>distinct.</span></h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature"><div class="feature-icon">◈</div><h3>Familiar foundation</h3><p>Planned around Linux Mint 22.x and the Cinnamon desktop experience.</p></article>
+        <article class="feature"><div class="feature-icon">◉</div><h3>Orange meets black</h3><p>A consistent visual identity across wallpapers, icons, menus and artwork.</p></article>
+        <article class="feature"><div class="feature-icon">⌘</div><h3>Useful by default</h3><p>A carefully selected set of everyday apps, with a focus on a simple desktop.</p></article>
+      </div>
+    </section>
+
+    <section class="section preview-section" id="screenshots">
+      <div class="section-heading"><p class="eyebrow">LOOK & FEEL</p><h2>A desktop with <span>character.</span></h2><p>These are design concepts, not screenshots of a finished release.</p></div>
+      <div class="preview-card">
+        <div class="fake-wallpaper"><img src="assets/cat.svg" alt="CAT LINUX cat emblem"><span>CAT LINUX</span><small>ORANGE / BLACK DESKTOP CONCEPT</small></div>
+      </div>
+    </section>
+
+    <section class="section download-section" id="download">
+      <div class="download-card">
+        <div><p class="eyebrow">GET THE SYSTEM</p><h2>CAT LINUX <span>1.0</span></h2><p>The ISO is not available yet. Follow the project while the first build is being developed and tested.</p></div>
+        <div class="download-side"><span class="pill">IN DEVELOPMENT</span><button class="button primary" disabled>ISO coming later</button><p class="fineprint">Do not download unofficial files claiming to be CAT LINUX.</p></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading"><p class="eyebrow">ABOUT THE PROJECT</p><h2>Small project. <span>Big curiosity.</span></h2></div>
+      <p>CAT LINUX is an independent, community-oriented Linux distribution project based on Linux Mint. The goal is to create a recognizable desktop experience while respecting the open-source projects it builds upon.</p>
+      <p class="fineprint">Linux Mint and Cinnamon are trademarks of their respective owners. CAT LINUX is an independent project and is not an official Linux Mint edition.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><img src="assets/cat.svg" alt=""><span><b>CAT</b> LINUX</span></a><span>© <span id="year"></span> CAT LINUX community project</span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
