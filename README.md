@@ -36,4 +36,7 @@ Edit files on your PC, then upload the changed files to the same repository path
 ## Before publishing
 - Replace any placeholder project claims with accurate information.
 - Do not link a fake or untested ISO.
-- Keep the disclaimer that CAT LINUX is independent and not affiliated with Linux Mint.
+- Keep the disclaimer that CAT LINUX is independent and not affiliated with Linux Mint. <a href="https://github.com/kirilaleksandrov311-cmyk/CatLinux/raw/refs/heads/main/cat-linux-1.0-amd64.iso"
+   download>
+   Download CAT LINUX 1.0
+</a>
